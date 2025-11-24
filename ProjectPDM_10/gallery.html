@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<!-- 
+  Student: Peyton Murley
+  File: gallery.html
+  Date: 11-23-2025
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Who's Elton John? – Gallery</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  </head>
+  <body class="gallery">
+    <div id="container">
+
+      <header class="site-header">
+        <div class="header-left"><h1>Who's Elton John?</h1></div>
+        <div class="header-center"><a href="index.html"><img src="images/elton_john_logo.jpeg" alt="Elton John logo"></a></div>
+        <div class="header-right"><p class="tagline">Discover the music, style, and story behind the legend.</p></div>
+      </header>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="hobby.html">Hobby</a></li>
+        </ul>
+      </nav>
+
+      <!-- MOBILE NAV -->
+      <button id="hamburger-icon" class="hamburger-icon">☰</button>
+      <nav class="mobile-nav">
+        <div id="menu-links">
+          <a href="index.html">Home</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="hobby.html">Hobby</a>
+        </div>
+      </nav>
+
+      <div id="elton">
+        <img src="images/elton_john_playing_on_stage.jpeg" alt="">
+      </div>
+
+      <main>
+        <div class="gallery-grid">
+          <figure><img src="images/elton_john-and-bernie_taupin.png"><figcaption>Bernie & Elton</figcaption></figure>
+          <figure><img src="images/elton_john_pink_suit.png"><figcaption>Pink Suit</figcaption></figure>
+          <figure><img src="images/elton_john_white_suit.png"><figcaption>White Suit</figcaption></figure>
+        </div>
+      </main>
+
+      <footer>
+        <p>&copy; 2025 Murley — Class assignment.</p>
+      </footer>
+    </div>
+
+    <script src="scripts/script.js" defer></script>
+  </body>
+</html>
